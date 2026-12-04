@@ -1,0 +1,26 @@
+{
+  "name": "RADDA Phone — Gestión y Catálogo",
+  "short_name": "RADDA Phone",
+  "description": "Panel multiplataforma de RADDA Phone para equipos iPhone, estadísticas y clientes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./raddaosc.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./radacla.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

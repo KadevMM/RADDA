@@ -1,0 +1,17 @@
+.DS_Store
+/src/
+/build/
+/desktop/
+/dist-macos/
+/supabase/
+/.venv/
+/scripts/
+/REDIMEI/
+/.wa_client.json
+/.wa_schedules.json
+/supabase-auth-rls.sql
+/supabase-schema.sql
+/Abrir RADDA.command
+*.numbers
+*.pyc
+__pycache__/
