@@ -9,6 +9,7 @@
 /REDIMEI/
 /.wa_client.json
 /.wa_schedules.json
+/.wa_notifications.json
 /supabase-auth-rls.sql
 /supabase-schema.sql
 /Abrir RADDA.command
