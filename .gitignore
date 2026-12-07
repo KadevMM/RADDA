@@ -16,3 +16,5 @@
 *.numbers
 *.pyc
 __pycache__/
+
+/facturas/
