@@ -1,4 +1,16 @@
 .DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+*.bak
+*.dump
+*.sql.enc
+/backups/
+/.supabase/
+/supabase/.temp/
 /src/
 /build/
 /desktop/
